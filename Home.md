@@ -11,7 +11,7 @@ Tools for testing the server (currently Jig)
 Common code between server and console
 
 ### MusicCast.Api
-Request DTOs 
+Request/Response DTOs 
 
 ### MusicCast.Client
 What is currently the `YamahaService`. Rename to `MusicCastClient`
